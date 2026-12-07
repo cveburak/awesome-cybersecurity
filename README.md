@@ -4,7 +4,7 @@
 
 <p>
 <a href="https://github.com/cveburak/awesome-cybersecurity/actions/workflows/link-check.yml"><img src="https://github.com/cveburak/awesome-cybersecurity/actions/workflows/link-check.yml/badge.svg?branch=main" alt="Link check status" height="28"></a>
-<img src="https://img.shields.io/badge/resources-239-0ea5e9?style=for-the-badge" alt="239 resources">
+<img src="https://img.shields.io/badge/resources-241-0ea5e9?style=for-the-badge" alt="241 resources">
 <img src="https://img.shields.io/badge/PRs-welcome-22c55e?style=for-the-badge" alt="PRs welcome">
 <a href="LICENSE"><img src="https://img.shields.io/badge/license-CC0_1.0-6b7280?style=for-the-badge" alt="CC0 1.0 license"></a>
 </p>
@@ -34,10 +34,10 @@ Filtered by offensive (pentest, red team, bug bounty) and defensive (SOC, DFIR, 
 ## 🗂️ Contents
 
 <table>
-<tr><td align="center" width="33%"><a href="#fundamentals"><b>🎓 Fundamentals</b></a><br><sub>8 resources</sub></td><td align="center" width="33%"><a href="#platforms"><b>🧪 Platforms</b></a><br><sub>16 resources</sub></td><td align="center" width="33%"><a href="#web"><b>🌐 Web</b></a><br><sub>11 resources</sub></td></tr>
+<tr><td align="center" width="33%"><a href="#fundamentals"><b>🎓 Fundamentals</b></a><br><sub>8 resources</sub></td><td align="center" width="33%"><a href="#platforms"><b>🧪 Platforms</b></a><br><sub>17 resources</sub></td><td align="center" width="33%"><a href="#web"><b>🌐 Web</b></a><br><sub>11 resources</sub></td></tr>
 <tr><td align="center" width="33%"><a href="#api"><b>🔌 API</b></a><br><sub>6 resources</sub></td><td align="center" width="33%"><a href="#mobile"><b>📱 Mobile</b></a><br><sub>12 resources</sub></td><td align="center" width="33%"><a href="#pentest"><b>🎯 Pentest &amp; Red Team</b></a><br><sub>13 resources</sub></td></tr>
 <tr><td align="center" width="33%"><a href="#blue-team"><b>🛡️ Blue Team</b></a><br><sub>16 resources</sub></td><td align="center" width="33%"><a href="#crypto"><b>🔐 Crypto</b></a><br><sub>7 resources</sub></td><td align="center" width="33%"><a href="#reverse"><b>🔬 RE &amp; Malware</b></a><br><sub>12 resources</sub></td></tr>
-<tr><td align="center" width="33%"><a href="#cloud"><b>☁️ Cloud</b></a><br><sub>8 resources</sub></td><td align="center" width="33%"><a href="#ai"><b>🤖 AI</b></a><br><sub>7 resources</sub></td><td align="center" width="33%"><a href="#ctf"><b>🚩 CTF</b></a><br><sub>8 resources</sub></td></tr>
+<tr><td align="center" width="33%"><a href="#cloud"><b>☁️ Cloud</b></a><br><sub>8 resources</sub></td><td align="center" width="33%"><a href="#ai"><b>🤖 AI</b></a><br><sub>8 resources</sub></td><td align="center" width="33%"><a href="#ctf"><b>🚩 CTF</b></a><br><sub>8 resources</sub></td></tr>
 <tr><td align="center" width="33%"><a href="#bug-bounty"><b>💰 Bug Bounty</b></a><br><sub>10 resources</sub></td><td align="center" width="33%"><a href="#standards"><b>📐 Standards</b></a><br><sub>14 resources</sub></td><td align="center" width="33%"><a href="#certs"><b>🏅 Certifications</b></a><br><sub>20 resources</sub></td></tr>
 <tr><td align="center" width="33%"><a href="#youtube"><b>📺 YouTube</b></a><br><sub>19 resources</sub></td><td align="center" width="33%"><a href="#books"><b>📚 Books</b></a><br><sub>12 resources</sub></td><td align="center" width="33%"><a href="#news"><b>🎙️ News</b></a><br><sub>11 resources</sub></td></tr>
 <tr><td align="center" width="33%"><a href="#vuln-apps"><b>🐛 Vulnerable Apps</b></a><br><sub>11 resources</sub></td><td align="center" width="33%"><a href="#tools"><b>🧰 Tools</b></a><br><sub>13 resources</sub></td><td align="center" width="33%"><a href="#turkish"><b>🇹🇷 Turkish</b></a><br><sub>5 resources</sub></td></tr>
@@ -127,7 +127,7 @@ Pick a role and jump to the relevant sections.
 
 ## 🧪 Training and Labs
 
-<sub>🟢 <b>6</b> free · 💳 <b>10</b> paid · <b>16</b> resources total</sub>
+<sub>🟢 <b>6</b> free · 💳 <b>11</b> paid · <b>17</b> resources total</sub>
 
 
 ### 🟢 Free
@@ -155,6 +155,8 @@ Pick a role and jump to the relevant sections.
 | [TCM Security Academy](https://academy.tcm-sec.com) | ⚔️ Pentest | 🟡 | Beginner–Intermediate | Practical Ethical Hacking and the PNPT certification |
 | [OffSec](https://www.offsec.com) | ⚔️ Pentest | 🔴 | Intermediate–Advanced | PEN-200 (OSCP), Proving Grounds and advanced courses |
 | [INE](https://ine.com) | ⚔️ Pentest | 🟡 | Beginner–Advanced | Certification paths including eJPT and eCPPT |
+| [CMD+CTRL Base Camp](https://www.cmdnctrlsecurity.com/training/) | 🛡️ AppSec | 🔴 | Beginner–Advanced | Role-based application security courses, hands-on labs and cyber ranges for software development teams. |
+
 
 <div align="right"><a href="#top">↑ Back to top</a></div>
 
@@ -416,7 +418,7 @@ Pick a role and jump to the relevant sections.
 
 ## 🤖 AI and LLM Security
 
-<sub>🟢 <b>6</b> free · 💳 <b>1</b> paid · <b>7</b> resources total</sub>
+<sub>🟢 <b>6</b> free · 💳 <b>2</b> paid · <b>8</b> resources total</sub>
 
 
 ### 🟢 Free
@@ -435,6 +437,7 @@ Pick a role and jump to the relevant sections.
 | Resource | Side / Role | Type | Price | Level | Notes |
 | --- | --- | --- | --- | --- | --- |
 | [Crucible (Dreadnode)](https://crucible.dreadnode.io) | ⚔️ AI Red Team | Platform | 🟡 | Intermediate | AI/ML security challenges |
+| [CMD+CTRL AI Security Training](https://www.cmdnctrlsecurity.com/training/ai-security-training/) | 🛡️ AppSec | Training | 🔴 | Beginner–Intermediate | Courses and labs covering LLM risks, prompt injection, and AI application security. |
 
 <div align="right"><a href="#top">↑ Back to top</a></div>
 
