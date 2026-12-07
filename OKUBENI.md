@@ -4,7 +4,7 @@
 
 <p>
 <a href="https://github.com/cveburak/awesome-cybersecurity/actions/workflows/link-check.yml"><img src="https://github.com/cveburak/awesome-cybersecurity/actions/workflows/link-check.yml/badge.svg?branch=main" alt="Bağlantı kontrolü durumu" height="28"></a>
-<img src="https://img.shields.io/badge/resources-239-0ea5e9?style=for-the-badge" alt="239 kaynak">
+<img src="https://img.shields.io/badge/resources-241-0ea5e9?style=for-the-badge" alt="241 kaynak">
 <img src="https://img.shields.io/badge/PRs-welcome-22c55e?style=for-the-badge" alt="PR'lar açık">
 <a href="LICENSE"><img src="https://img.shields.io/badge/license-CC0_1.0-6b7280?style=for-the-badge" alt="CC0 1.0 lisansı"></a>
 </p>
@@ -34,10 +34,10 @@ Ofansif (pentest, red team, bug bounty) ve defansif (SOC, DFIR, blue team) rolle
 ## 🗂️ İçindekiler
 
 <table>
-<tr><td align="center" width="33%"><a href="#fundamentals"><b>🎓 Temeller</b></a><br><sub>8 kaynak</sub></td><td align="center" width="33%"><a href="#platforms"><b>🧪 Platformlar</b></a><br><sub>16 kaynak</sub></td><td align="center" width="33%"><a href="#web"><b>🌐 Web</b></a><br><sub>11 kaynak</sub></td></tr>
+<tr><td align="center" width="33%"><a href="#fundamentals"><b>🎓 Temeller</b></a><br><sub>8 kaynak</sub></td><td align="center" width="33%"><a href="#platforms"><b>🧪 Platformlar</b></a><br><sub>17 kaynak</sub></td><td align="center" width="33%"><a href="#web"><b>🌐 Web</b></a><br><sub>11 kaynak</sub></td></tr>
 <tr><td align="center" width="33%"><a href="#api"><b>🔌 API</b></a><br><sub>6 kaynak</sub></td><td align="center" width="33%"><a href="#mobile"><b>📱 Mobil</b></a><br><sub>12 kaynak</sub></td><td align="center" width="33%"><a href="#pentest"><b>🎯 Pentest ve Red Team</b></a><br><sub>13 kaynak</sub></td></tr>
 <tr><td align="center" width="33%"><a href="#blue-team"><b>🛡️ Blue Team</b></a><br><sub>16 kaynak</sub></td><td align="center" width="33%"><a href="#crypto"><b>🔐 Kripto</b></a><br><sub>7 kaynak</sub></td><td align="center" width="33%"><a href="#reverse"><b>🔬 RE ve Malware</b></a><br><sub>12 kaynak</sub></td></tr>
-<tr><td align="center" width="33%"><a href="#cloud"><b>☁️ Bulut</b></a><br><sub>8 kaynak</sub></td><td align="center" width="33%"><a href="#ai"><b>🤖 AI</b></a><br><sub>7 kaynak</sub></td><td align="center" width="33%"><a href="#ctf"><b>🚩 CTF</b></a><br><sub>8 kaynak</sub></td></tr>
+<tr><td align="center" width="33%"><a href="#cloud"><b>☁️ Bulut</b></a><br><sub>8 kaynak</sub></td><td align="center" width="33%"><a href="#ai"><b>🤖 AI</b></a><br><sub>8 kaynak</sub></td><td align="center" width="33%"><a href="#ctf"><b>🚩 CTF</b></a><br><sub>8 kaynak</sub></td></tr>
 <tr><td align="center" width="33%"><a href="#bug-bounty"><b>💰 Bug Bounty</b></a><br><sub>10 kaynak</sub></td><td align="center" width="33%"><a href="#standards"><b>📐 Standartlar</b></a><br><sub>14 kaynak</sub></td><td align="center" width="33%"><a href="#certs"><b>🏅 Sertifikalar</b></a><br><sub>20 kaynak</sub></td></tr>
 <tr><td align="center" width="33%"><a href="#youtube"><b>📺 YouTube</b></a><br><sub>19 kaynak</sub></td><td align="center" width="33%"><a href="#books"><b>📚 Kitaplar</b></a><br><sub>12 kaynak</sub></td><td align="center" width="33%"><a href="#news"><b>🎙️ Haber</b></a><br><sub>11 kaynak</sub></td></tr>
 <tr><td align="center" width="33%"><a href="#vuln-apps"><b>🐛 Zafiyetli Uygulamalar</b></a><br><sub>11 kaynak</sub></td><td align="center" width="33%"><a href="#tools"><b>🧰 Araçlar</b></a><br><sub>13 kaynak</sub></td><td align="center" width="33%"><a href="#turkish"><b>🇹🇷 Türkçe</b></a><br><sub>5 kaynak</sub></td></tr>
@@ -127,7 +127,7 @@ Bir rol seçin; ilgili bölümlere buradan gidin.
 
 ## 🧪 Eğitim ve Lab Platformları
 
-<sub>🟢 <b>6</b> ücretsiz · 💳 <b>10</b> ücretli · toplam <b>16</b> kaynak</sub>
+<sub>🟢 <b>6</b> ücretsiz · 💳 <b>11</b> ücretli · toplam <b>17</b> kaynak</sub>
 
 
 ### 🟢 Ücretsiz
@@ -155,6 +155,7 @@ Bir rol seçin; ilgili bölümlere buradan gidin.
 | [TCM Security Academy](https://academy.tcm-sec.com) | ⚔️ Pentest | 🟡 | Başlangıç–Orta | Practical Ethical Hacking ve PNPT sertifikası |
 | [OffSec](https://www.offsec.com) | ⚔️ Pentest | 🔴 | Orta–İleri | PEN-200 (OSCP), Proving Grounds ve ileri kurslar |
 | [INE](https://ine.com) | ⚔️ Pentest | 🟡 | Başlangıç–İleri | eJPT ve eCPPT dahil sertifika yolları |
+| [CMD+CTRL Base Camp](https://www.cmdnctrlsecurity.com/training/) | 🛡️ AppSec | 🔴 | Başlangıç–İleri | Yazılım geliştirme ekipleri için rol bazlı uygulama güvenliği kursları, uygulamalı lab'ler ve siber güvenlik simülasyon ortamları. |
 
 <div align="right"><a href="#top">↑ Başa dön</a></div>
 
@@ -416,7 +417,7 @@ Bir rol seçin; ilgili bölümlere buradan gidin.
 
 ## 🤖 Yapay Zekâ ve LLM Güvenliği
 
-<sub>🟢 <b>6</b> ücretsiz · 💳 <b>1</b> ücretli · toplam <b>7</b> kaynak</sub>
+<sub>🟢 <b>6</b> ücretsiz · 💳 <b>2</b> ücretli · toplam <b>8</b> kaynak</sub>
 
 
 ### 🟢 Ücretsiz
@@ -435,6 +436,7 @@ Bir rol seçin; ilgili bölümlere buradan gidin.
 | Kaynak | Yön / Rol | Tür | Fiyat | Seviye | Not |
 | --- | --- | --- | --- | --- | --- |
 | [Crucible (Dreadnode)](https://crucible.dreadnode.io) | ⚔️ AI Red Team | Platform | 🟡 | Orta | AI/ML güvenliği challenge'ları |
+| [CMD+CTRL AI Security Training](https://www.cmdnctrlsecurity.com/training/ai-security-training/) | 🛡️ AppSec | Eğitim | 🔴 | Başlangıç–Orta | LLM riskleri, prompt injection ve yapay zekâ uygulama güvenliği üzerine kurslar ve lab'ler. |
 
 <div align="right"><a href="#top">↑ Başa dön</a></div>
 
