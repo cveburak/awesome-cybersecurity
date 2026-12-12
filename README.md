@@ -4,7 +4,7 @@
 
 <p>
 <a href="https://github.com/cveburak/awesome-cybersecurity/actions/workflows/link-check.yml"><img src="https://github.com/cveburak/awesome-cybersecurity/actions/workflows/link-check.yml/badge.svg?branch=main" alt="Link check status" height="28"></a>
-<img src="https://img.shields.io/badge/resources-239-0ea5e9?style=for-the-badge" alt="239 resources">
+<img src="https://img.shields.io/badge/resources-240-0ea5e9?style=for-the-badge" alt="240 resources">
 <img src="https://img.shields.io/badge/PRs-welcome-22c55e?style=for-the-badge" alt="PRs welcome">
 <a href="LICENSE"><img src="https://img.shields.io/badge/license-CC0_1.0-6b7280?style=for-the-badge" alt="CC0 1.0 license"></a>
 </p>
@@ -701,7 +701,7 @@ Pick a role and jump to the relevant sections.
 
 ## 🧰 Security Tools
 
-<sub>🟢 <b>11</b> free · 💳 <b>2</b> paid · <b>13</b> resources total</sub>
+<sub>🟢 <b>11</b> free · 💳 <b>3</b> paid · <b>14</b> resources total</sub>
 
 
 ### 🟢 Free
@@ -726,6 +726,7 @@ Pick a role and jump to the relevant sections.
 | --- | --- | --- | --- |
 | [Burp Suite](https://portswigger.net/burp) | ⚔️ Web | Web proxy / scanner | 🟡 |
 | [Metasploit Framework](https://www.metasploit.com) | ⚔️ Pentest | Exploit framework | 🟡 |
+| [UserSearch](https://usersearch.com/) | 🛡️ OSINT | Username, email and phone research with integrated premium data; limited free username checks, account required for full access and payment for premium data | 🟡 |
 
 <div align="right"><a href="#top">↑ Back to top</a></div>
 

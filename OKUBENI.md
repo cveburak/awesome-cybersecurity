@@ -4,7 +4,7 @@
 
 <p>
 <a href="https://github.com/cveburak/awesome-cybersecurity/actions/workflows/link-check.yml"><img src="https://github.com/cveburak/awesome-cybersecurity/actions/workflows/link-check.yml/badge.svg?branch=main" alt="Bağlantı kontrolü durumu" height="28"></a>
-<img src="https://img.shields.io/badge/resources-239-0ea5e9?style=for-the-badge" alt="239 kaynak">
+<img src="https://img.shields.io/badge/resources-240-0ea5e9?style=for-the-badge" alt="240 kaynak">
 <img src="https://img.shields.io/badge/PRs-welcome-22c55e?style=for-the-badge" alt="PR'lar açık">
 <a href="LICENSE"><img src="https://img.shields.io/badge/license-CC0_1.0-6b7280?style=for-the-badge" alt="CC0 1.0 lisansı"></a>
 </p>
@@ -701,7 +701,7 @@ Bir rol seçin; ilgili bölümlere buradan gidin.
 
 ## 🧰 Araçlar
 
-<sub>🟢 <b>11</b> ücretsiz · 💳 <b>2</b> ücretli · toplam <b>13</b> kaynak</sub>
+<sub>🟢 <b>11</b> ücretsiz · 💳 <b>3</b> ücretli · toplam <b>14</b> kaynak</sub>
 
 
 ### 🟢 Ücretsiz
@@ -726,6 +726,7 @@ Bir rol seçin; ilgili bölümlere buradan gidin.
 | --- | --- | --- | --- |
 | [Burp Suite](https://portswigger.net/burp) | ⚔️ Web | Web proxy / tarayıcı | 🟡 |
 | [Metasploit Framework](https://www.metasploit.com) | ⚔️ Pentest | Exploit framework | 🟡 |
+| [UserSearch](https://usersearch.com/) | 🛡️ OSINT | Entegre premium verilerle kullanıcı adı, e-posta ve telefon araştırması; bazı kullanıcı adı sorguları hesapsız, tam erişim için hesap ve premium veriler için ödeme gerekir | 🟡 |
 
 <div align="right"><a href="#top">↑ Başa dön</a></div>
 
