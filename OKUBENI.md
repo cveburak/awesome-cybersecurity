@@ -4,7 +4,7 @@
 
 <p>
 <a href="https://github.com/cveburak/awesome-cybersecurity/actions/workflows/link-check.yml"><img src="https://github.com/cveburak/awesome-cybersecurity/actions/workflows/link-check.yml/badge.svg?branch=main" alt="Bağlantı kontrolü durumu" height="28"></a>
-<img src="https://img.shields.io/badge/resources-239-0ea5e9?style=for-the-badge" alt="239 kaynak">
+<img src="https://img.shields.io/badge/resources-240-0ea5e9?style=for-the-badge" alt="240 kaynak">
 <img src="https://img.shields.io/badge/PRs-welcome-22c55e?style=for-the-badge" alt="PR'lar açık">
 <a href="LICENSE"><img src="https://img.shields.io/badge/license-CC0_1.0-6b7280?style=for-the-badge" alt="CC0 1.0 lisansı"></a>
 </p>
@@ -40,7 +40,7 @@ Ofansif (pentest, red team, bug bounty) ve defansif (SOC, DFIR, blue team) rolle
 <tr><td align="center" width="33%"><a href="#cloud"><b>☁️ Bulut</b></a><br><sub>8 kaynak</sub></td><td align="center" width="33%"><a href="#ai"><b>🤖 AI</b></a><br><sub>7 kaynak</sub></td><td align="center" width="33%"><a href="#ctf"><b>🚩 CTF</b></a><br><sub>8 kaynak</sub></td></tr>
 <tr><td align="center" width="33%"><a href="#bug-bounty"><b>💰 Bug Bounty</b></a><br><sub>10 kaynak</sub></td><td align="center" width="33%"><a href="#standards"><b>📐 Standartlar</b></a><br><sub>14 kaynak</sub></td><td align="center" width="33%"><a href="#certs"><b>🏅 Sertifikalar</b></a><br><sub>20 kaynak</sub></td></tr>
 <tr><td align="center" width="33%"><a href="#youtube"><b>📺 YouTube</b></a><br><sub>19 kaynak</sub></td><td align="center" width="33%"><a href="#books"><b>📚 Kitaplar</b></a><br><sub>12 kaynak</sub></td><td align="center" width="33%"><a href="#news"><b>🎙️ Haber</b></a><br><sub>11 kaynak</sub></td></tr>
-<tr><td align="center" width="33%"><a href="#vuln-apps"><b>🐛 Zafiyetli Uygulamalar</b></a><br><sub>11 kaynak</sub></td><td align="center" width="33%"><a href="#tools"><b>🧰 Araçlar</b></a><br><sub>13 kaynak</sub></td><td align="center" width="33%"><a href="#turkish"><b>🇹🇷 Türkçe</b></a><br><sub>5 kaynak</sub></td></tr>
+<tr><td align="center" width="33%"><a href="#vuln-apps"><b>🐛 Zafiyetli Uygulamalar</b></a><br><sub>11 kaynak</sub></td><td align="center" width="33%"><a href="#tools"><b>🧰 Araçlar</b></a><br><sub>14 kaynak</sub></td><td align="center" width="33%"><a href="#turkish"><b>🇹🇷 Türkçe</b></a><br><sub>5 kaynak</sub></td></tr>
 </table>
 
 ---
@@ -701,7 +701,7 @@ Bir rol seçin; ilgili bölümlere buradan gidin.
 
 ## 🧰 Araçlar
 
-<sub>🟢 <b>11</b> ücretsiz · 💳 <b>2</b> ücretli · toplam <b>13</b> kaynak</sub>
+<sub>🟢 <b>11</b> ücretsiz · 💳 <b>3</b> ücretli · toplam <b>14</b> kaynak</sub>
 
 
 ### 🟢 Ücretsiz
@@ -726,6 +726,7 @@ Bir rol seçin; ilgili bölümlere buradan gidin.
 | --- | --- | --- | --- |
 | [Burp Suite](https://portswigger.net/burp) | ⚔️ Web | Web proxy / tarayıcı | 🟡 |
 | [Metasploit Framework](https://www.metasploit.com) | ⚔️ Pentest | Exploit framework | 🟡 |
+| [HackerMe](https://hackerme.ai/) | 🛡️ AppSec | Harici web sitesi güvenlik tarayıcısı | 🟡 |
 
 <div align="right"><a href="#top">↑ Başa dön</a></div>
 
